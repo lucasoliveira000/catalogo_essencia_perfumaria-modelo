@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Catálogo de Body Splash - Essência Perfumaria."><meta name="theme-color" content="#faf7f3"><title>Body Splash | Essência Perfumaria</title><link rel="stylesheet" href="css/style.css"></head><body data-categoria="body-splash">
+<header class="topbar">
+<a class="brand" href="index.html"><span class="brand-mark">E.</span><span class="brand-name">ESSÊNCIA <strong>PERFUMARIA</strong><small>BELEZA • CUIDADO • PERFUME</small></span></a>
+<nav class="nav" aria-label="Navegação principal"><a href="index.html#categorias">Categorias</a><a href="index.html#sobre">Sobre</a><a href="index.html#contato">Contato</a></nav>
+<a class="button button-small" data-whatsapp href="#" target="_blank" rel="noopener">Fale conosco ↗</a>
+<button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button></header>
+<main class="catalog-page"><section class="catalog-hero"><div class="breadcrumb"><a href="index.html">Início</a><span>/</span><span>Body Splash</span></div><p class="eyebrow" id="numero-categoria">03 / CATÁLOGO</p><h1 id="titulo-categoria">Body Splash</h1><p id="descricao-categoria">Perfumes leves e refrescantes para reaplicar ao longo do dia.</p></section><section class="catalog-content"><div class="catalog-toolbar"><p id="quantidade">Conheça nossas opções</p><a class="back-link" href="index.html#categorias">← Voltar às categorias</a></div><div class="catalog-grid" id="produtos"></div><p class="catalog-note">As áreas dos produtos estão sem fotografias, conforme solicitado. Você poderá adicionar as imagens reais dos produtos posteriormente. Consulte disponibilidade, marcas e valores pelo WhatsApp.</p></section></main>
+<footer class="catalog-footer">© 2026 Essência Perfumaria · <a href="index.html">Voltar ao início</a></footer>
+<script src="js/config.js"></script><script src="js/catalogo.js"></script>
+<script src="js/config.js"></script><script>
+const menuButton=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav');
+menuButton.addEventListener('click',()=>{const opened=nav.classList.toggle('nav-open');menuButton.setAttribute('aria-expanded',opened);menuButton.textContent=opened?'✕':'☰';});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('nav-open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰';}));
+document.querySelectorAll('[data-whatsapp]').forEach(a=>a.href='https://wa.me/'+window.LOJA.whatsapp+'?text='+encodeURIComponent('Olá! Vim pelo catálogo da '+window.LOJA.nome+' e gostaria de conhecer os produtos.'));
+</script>
+</body></html>
